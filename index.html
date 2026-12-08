@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="探索四縣腔客語拼音，將生活詞彙組合成 AI 歌曲創作靈感。">
+<title>山歌簿｜客語拼音 × AI 歌曲創作</title><link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="script.js" defer></script>
+</head>
+<body><div class="shell">
+<header><a class="brand" href="#"><b>山</b><span>山歌簿<small>HAKKA SONGBOOK</small></span></a><div class="header-actions"><span class="edition">● 四縣腔・創作工具</span><button id="reset-all" class="link-button" type="button">重置全部篩選／草稿</button></div></header>
+<section class="hero"><div><p class="eyebrow">LANGUAGE · MEMORY · MUSIC</p><h1>把客語，寫進<span>一首歌。</span></h1><p>從熟悉的詞彙出發，聽見山城的聲音。挑選四縣腔客語、試試多國擬音，再把靈感交給 AI 歌曲生成器。</p></div><aside>𠊎講客　✳　𠊎寫歌</aside></section>
+<main class="columns">
+<section class="panel"><div class="heading"><div><small>01 / WORD BANK</small><h2>客語詞彙簿</h2><p>尋一個詞，寫一段歌。</p></div><span class="count"><strong id="result-count">0</strong> 個詞</span></div>
+<label class="search">⌕ <input id="search-input" type="search" placeholder="搜尋客語、華語、拼音或擬音…"><kbd>/</kbd></label><div id="category-filters" class="filters" aria-label="詞彙分類"></div>
+<div id="word-list" class="word-list" aria-live="polite"></div><div id="empty-state" class="empty" hidden><b>找不到這個詞</b><p>換個關鍵字，或選擇其他分類試試。</p></div>
+<p class="footnote">拼音採四縣腔標記；擬音供創作參考，實際讀音請以母語者為準。</p></section>
+<section class="panel"><div class="heading"><div><small>02 / SONG STUDIO</small><h2>歌曲靈感工作台</h2><p>選一種心情，讓歌慢慢成形。</p></div><span class="music">♫</span></div>
+<div class="selectors"><label>歌曲主題<select id="theme-select"></select></label><label>音樂曲風<select id="genre-select"></select></label></div>
+<button id="random-inspiration" class="random">🎲 隨機抽靈感 <span>主題 × 曲風</span></button>
+<div class="draft-title"><label for="lyrics-draft">歌詞草稿</label><span id="draft-count">0 字</span></div><p class="hint">把詞彙加入歌詞，或直接在這裡寫下你的句子。</p>
+<textarea id="lyrics-draft" rows="7" placeholder="在山路盡頭，風吹過𠊎个屋下…&#10;試著寫下你的 [Verse] 或 [Chorus] 靈感。"></textarea><div class="draft-actions"><span id="draft-status">草稿會即時同步至 Prompt</span><button id="clear-draft" class="link-button">清空草稿</button></div>
+<div class="prompt-heading"><div><small>READY TO CREATE</small><h3>AI 音樂 Prompt</h3></div><span class="badge">SUNO READY</span></div><pre id="prompt-preview" aria-live="polite"></pre>
+<button id="copy-prompt" class="copy">▣ 一鍵複製 Prompt</button><p class="privacy">所有內容只在此頁面處理，不會上傳至伺服器。</p></section>
+</main><footer><span>用語言記錄生活，用旋律帶它回家。</span><span>山歌簿 ✳ MADE FOR THE NEXT GENERATION</span></footer></div><div id="toast" class="toast" role="status" aria-live="polite"></div></body></html>
